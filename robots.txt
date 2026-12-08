@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kidrain-hash.github.io/kids-coding-kit/sitemap.xml
