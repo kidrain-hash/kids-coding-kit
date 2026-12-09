@@ -48,6 +48,23 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "미니게임 코딩 키트 — 초·중등 코딩 입문 6종",
+  "description": "설치 없이 브라우저에서 실행되는 미니게임 6종의 전체 소스와 18단계 미션 워크북, 학부모·선생님 가이드. 숫자만 바꿔도 게임이 달라지는 초·중등 코딩 입문 키트.",
+  "image": "https://kidrain-hash.github.io/kids-coding-kit/og-image.png",
+  "brand": { "@type": "Brand", "name": "코딩놀이터" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://smartstore.naver.com/kids-coding/products/13934529414",
+    "priceCurrency": "KRW",
+    "price": "14900",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
 <style>
   :root{
@@ -602,12 +619,9 @@
             <li><span class="check">✓</span><span>모든 게임 <b>설정 구역 한국어 주석</b> 포함</span></li>
             <li><span class="check">✓</span><span>인터넷 없이 실행 · 설치 불필요</span></li>
           </ul>
-          <!-- ✅ 판매 링크 연결 방법:
-               1) 아래 a 태그 href="#" 를 실제 크몽/스마트스토어 상품 URL로 바꿉니다.
-               2) class="js-buy" 의 data-state="soon" 을 data-state="ready" 로 바꿉니다.
-               그러면 '준비 중' 안내 대신 실제 링크로 이동합니다. -->
-          <a class="btn btn-primary js-buy" data-state="soon" href="#" style="margin-top:20px">전체 키트 구매하기 · 14,900원</a>
-          <p class="buy-note">구매 버튼은 판매 페이지 오픈 시 연결됩니다. 환불·이용 안내는 판매처 정책을 따릅니다.</p>
+          <!-- 판매 링크: 네이버 스마트스토어 상품 페이지 -->
+          <a class="btn btn-primary js-buy" data-state="ready" href="https://smartstore.naver.com/kids-coding/products/13934529414" target="_blank" rel="noopener" style="margin-top:20px">전체 키트 구매하기 · 14,900원</a>
+          <p class="buy-note">구매 버튼을 누르면 네이버 스마트스토어 판매 페이지로 이동합니다. 환불·이용 안내는 판매처 정책을 따릅니다.</p>
         </div>
 
         <div class="sidecard">
@@ -664,8 +678,8 @@
       <div class="final">
         <h2>오늘, 아이가 처음으로<br>“내가 만든 게임”이라고 말하게</h2>
         <p>무료 체험판으로 먼저 해보고, 마음에 들면 전체 키트로 6종을 모두 받으세요.</p>
-        <a class="btn btn-sun js-buy" data-state="soon" href="#buy">전체 키트 구매하기 · 14,900원</a>
-        <p class="small">또는 <a href="#play" style="color:#ffe28a;text-decoration:underline">무료 체험부터</a> · 카드 결제/간편결제 지원 예정</p>
+        <a class="btn btn-sun js-buy" data-state="ready" href="https://smartstore.naver.com/kids-coding/products/13934529414" target="_blank" rel="noopener">전체 키트 구매하기 · 14,900원</a>
+        <p class="small">또는 <a href="#play" style="color:#ffe28a;text-decoration:underline">무료 체험부터</a> · 네이버 스마트스토어에서 카드·간편결제로 구매</p>
       </div>
     </div>
   </section>
@@ -676,7 +690,7 @@
     <div>
       <strong>코딩놀이터 · 미니게임 코딩 키트</strong>
       <p>초·중등 학생을 위한 웹 미니게임 코딩 입문 자료<br>
-      문의: <a href="mailto:hello@example.com">hello@example.com</a> (판매 오픈 시 실제 연락처로 교체)</p>
+      문의: <a href="mailto:niardik@gmail.com">niardik@gmail.com</a></p>
       <p style="margin-top:8px; color:#9aa2bd">© 2026 코딩놀이터. All rights reserved.</p>
     </div>
     <div class="foot-links">
@@ -1118,7 +1132,7 @@
   $('btnStart').addEventListener('click', startGame);
   $('btnAgain').addEventListener('click', startGame);
 
-  /* ---------- 구매 버튼 (판매 링크 연결 전) ---------- */
+  /* ---------- 구매 버튼 (판매 페이지 연결 전에는 안내만) ---------- */
   Array.prototype.forEach.call(document.querySelectorAll('.js-buy'), function (a) {
     a.addEventListener('click', function (e) {
       if (a.dataset.state !== 'ready') {
